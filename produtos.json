@@ -1,386 +1,386 @@
 [
   {
     "id": 1,
-    "title": "Combo Casal X-Bacon",
-    "description": "2 X-Bacon artesanais, batata frita média e 2 refrigerantes.",
-    "price": 110.99,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/79619/joes-kc-ribs-brisket-and-burnt-ends.6710e994980e485e6441b794717ad6fb.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "title": "Kit 4 Hambúrgueres Artesanais Gourmet",
+    "description": "4 hambúrgueres artesanais com pão brioche, queijo e molho especial.",
+    "price": 99,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/137148/Gramercy-Tavern-Burger-and-Kielbasa-Kit-6.4.21-72ppi-1x1-15.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
     "category": "combos"
   },
   {
     "id": 2,
-    "title": "Combo Smash Duplo",
-    "description": "2 smash burgers duplos com cheddar, batata frita e refrigerante.",
-    "price": 89,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/66752/carolina-bbq-oink-sampler.1340b5a10cedc238cb2280306dd1d5a5.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "title": "Combo 8 Cheeseburgers Clássicos",
+    "description": "8 cheeseburgers com cheddar derretido, picles e pão macio.",
+    "price": 49,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/134862/shake-shack-shackburger-8-pack.973a5e26836ea86d7e86a327becea2b0.png?ixlib=react-9.0.2&auto=format&ar=1%3A1",
     "category": "combos"
   },
   {
     "id": 3,
-    "title": "Combo Festa 6 Hambúrgueres",
-    "description": "6 hambúrgueres artesanais, 2 porções de batata e refrigerantes.",
-    "price": 199,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/131249/texas-monthlys-1-bbq-brisket.1006a061be7acae03992e420fbca995a.png?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "title": "Kit Cheeseburger Completo para 4",
+    "description": "Pães, hambúrgueres, queijo e molhos para montar 4 cheeseburgers.",
+    "price": 99,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/132933/gotts-complete-cheeseburger-kit-for-4.7bdc74104b193427b3fe6eae39e05b5e.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
     "category": "combos"
   },
   {
     "id": 4,
-    "title": "Combo Dupla X-Salada",
-    "description": "2 X-Salada com alface, tomate e maionese, mais batata frita.",
-    "price": 79,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/137366/Central-BBQ-Ribs-Pulled-Pork-Dinner-1.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "title": "Kit Burger Especial da Casa para 6",
+    "description": "6 burgers com molho especial, queijo e cebola caramelizada.",
+    "price": 99,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/131436/le-big-matt-kit-for-6.1ddae6e382bb3218eeb0fd5247de115a.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
     "category": "combos"
   },
   {
     "id": 5,
-    "title": "Combo Festa 8 X-Tudo",
-    "description": "8 X-Tudo com bacon, ovo, presunto e queijo, mais batata grande.",
-    "price": 249,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/110384/whole-brisket-texas-barbecue-bbq-sauce.e07ee4818b20ed43d217bf67fedd41ce.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "title": "Combo 16 Cheeseburgers Clássicos",
+    "description": "16 cheeseburgers prontos para festas e confraternizações.",
+    "price": 89,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/134022/shake-shack-shackburger-16-pack.316f8b09144db65931ea29e34869287a.png?ixlib=react-9.0.2&auto=format&ar=1%3A1",
     "category": "combos"
   },
   {
     "id": 6,
-    "title": "Combo Churrasqueiro Picanha",
-    "description": "6 burgers de picanha com queijo provolone e farofa de bacon.",
-    "price": 189,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/101071/whole-texas-smoked-brisket.a5558a25381e271408e197936e7985d8.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
-    "category": "combos"
+    "title": "Hambúrguer de Wagyu (12 un)",
+    "description": "Caixa com 12 hambúrgueres de carne wagyu, macios e suculentos.",
+    "price": 129,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/107019/wagyu-burger-patties-12-pack.6116f4cd648dee20651f99e21e7d758b.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "category": "carnes"
   },
   {
     "id": 7,
-    "title": "Combo Amigos 4 Burgers",
-    "description": "4 hambúrgueres variados e batata frita grande para dividir.",
-    "price": 139,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/110287/barbeque-sampler-for-4-6.edb4e60564852c9d0227634c31fab279.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
-    "category": "combos"
+    "title": "Hambúrguer Prime 220g (18 un)",
+    "description": "18 hambúrgueres de carne bovina prime, 220g cada.",
+    "price": 175.95,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/133009/usda-prime-burgers-pack-of-18-8oz-each.274c67f15aa1c0b210dbf51801706670.png?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "category": "carnes"
   },
   {
     "id": 8,
-    "title": "Combo Família X-Burger",
-    "description": "4 X-Burger clássicos, batata frita e refrigerante 2L.",
-    "price": 109,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/137368/Central-BBQ-Ribs-Pulled-Pork-Party-Pack-1_.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "title": "Kit Burger Recheado para 6",
+    "description": "6 burgers recheados com queijo, bacon e molho da casa.",
+    "price": 129,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/133829/burger-bomb-kit-for-6.b0430200cfc153c1c15c7997236a6152.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
     "category": "combos"
   },
   {
     "id": 9,
-    "title": "Combo Trio de Burgers",
-    "description": "1 X-Bacon, 1 X-Salada e 1 X-Egg, com batata e refrigerante.",
-    "price": 139,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/90406/mini-trinity-bbq-combo-brisket-ribs-and-links.245582f593bf64b23b57dfca2be18cfd.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "title": "Kit Duplo Smash para 4",
+    "description": "4 burgers duplos estilo smash com queijo e molho especial.",
+    "price": 79,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/122768/handf-double-stack-burger-kit-for-4.4ee9f54b1d6087e9996335f07c13e5cd.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
     "category": "combos"
   },
   {
     "id": 10,
-    "title": "Combo Burger + Frango Crocante",
-    "description": "Hambúrguer artesanal e sanduíche de frango crocante com batata.",
-    "price": 129,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/113814/blue-smoke-baby-back-ribs-backyard-barbecue-chicken-combo.a95a3e632ae324f719738a2a5c1dff6e.png?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "title": "Kit Festa de Hambúrgueres",
+    "description": "Seleção de hambúrgueres, pães e molhos para a festa.",
+    "price": 109,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/66179/the-burger-bash-package.bd9d12d031865940bbe5faf15f1a62f8.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
     "category": "combos"
   },
   {
     "id": 11,
-    "title": "Combo Mega Festa 10 Burgers",
-    "description": "10 hambúrgueres variados, 3 porções e refrigerantes.",
-    "price": 289,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/131846/whole-brisket-sausage-texas-barbecue-bbq-sauce.ffb470cab2f454fd848faa5dddfe65f5.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "title": "Kit 4 Burgers ao Molho de Pimenta-do-Reino",
+    "description": "4 hambúrgueres com queijo e molho cremoso de pimenta-do-reino.",
+    "price": 99,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/103477/burger-au-poivre-kit-4-pack.3ca0e39b02db753304cd185638dad518.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
     "category": "combos"
   },
   {
     "id": 12,
-    "title": "Combo Galera X-Bacon",
-    "description": "4 X-Bacon com cheddar cremoso e batata frita grande.",
-    "price": 139,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/66734/bbq-meat-lovers-special-for-10.36ca670fda4bfa783c2ea9165e068d26.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
-    "category": "combos"
+    "title": "Blend Bovino para Hambúrguer 1,8kg",
+    "description": "Blend de carnes bovinas para moldar hambúrgueres em casa.",
+    "price": 79,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/96214/goldbelly-burger-blend-1-lb.13a21b66edf7173a59c75c3a6d2f981b.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "category": "carnes"
   },
   {
     "id": 13,
-    "title": "Combo Gigante X-Tudo",
-    "description": "6 X-Tudo completos, onion rings e refrigerantes.",
-    "price": 229,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/132122/the-big-ugly-bbq-dinner-for-6.2dfae7818811adddce85cc1a910881a0.jpeg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "title": "Kit Cheeseburger Completo para 8",
+    "description": "Pães, hambúrgueres, queijo e molhos para montar 8 cheeseburgers.",
+    "price": 149,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/133967/gotts-complete-cheeseburger-kit-for-8.092aa049d00286fa1733d720decc782e.jpeg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
     "category": "combos"
   },
   {
     "id": 14,
-    "title": "Combo Mini Burgers",
-    "description": "12 mini hambúrgueres de carne, frango e calabresa.",
-    "price": 169,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/134182/mighty-quinns-bbq-sampler-pack.1bfe4a0665edc565756f5241bf25840e.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "title": "Combo Burger + Linguiça Defumada",
+    "description": "Hambúrgueres artesanais acompanhados de linguiça defumada.",
+    "price": 149,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/135126/Gramercy-Tavern-Burger-and-Kielbasa-Kit-6.4.21-72ppi-1x1-47.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
     "category": "combos"
   },
   {
     "id": 15,
-    "title": "Burger de Picanha Premium",
-    "description": "Blend de picanha 180g, queijo prato e maionese defumada no pão brioche.",
-    "price": 109,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/92395/post-oak-smoked-usda-prime-half-brisket.6f17178dde7d806670bcc73ff11762b3.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
-    "category": "hamburgueres"
+    "title": "Combo 4 Burgers Recheados + Bolinhos de Batata-Doce",
+    "description": "4 burgers recheados de queijo com bolinhos de batata-doce.",
+    "price": 99,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/114296/classic-juicy-lucy-burgers-sweet-potato-puffs-4-pack.b726cfe63b6e1584a4e3c01db24f97d2.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "category": "combos"
   },
   {
     "id": 16,
-    "title": "Combo Festa 12 Burgers",
-    "description": "12 hambúrgueres variados e porções de batata para a turma.",
-    "price": 269,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/91821/best-of-texas-bbq-combo-serves-14.7ae90266335e539c67e77fed14b43029.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "title": "Kit 5 Burgers Recheados de Queijo",
+    "description": "5 burgers com queijo derretido no recheio, pães inclusos.",
+    "price": 79,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/132203/juicy-lucy-burger-kit-5-pack.2902a0c8549449529e87f902f425f9ae.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
     "category": "combos"
   },
   {
     "id": 17,
-    "title": "Combo Escolha 4 Burgers",
-    "description": "Monte seu combo com 4 hambúrgueres do cardápio.",
-    "price": 109.95,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/133378/choose-your-own-world-championship-bbq-4-pack.d5216e2b1c2a92f481fc9d1c7a15e8df.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
-    "category": "combos"
+    "title": "Hambúrguer de Cheddar Maturado com Jalapeño (6 un)",
+    "description": "6 hambúrgueres com cheddar maturado e pimenta jalapeño.",
+    "price": 139,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/124204/blue-aged-cheddar-jalapeno-burgers-6-pack.a8e79d575c4a6883a0a4daed6a18b635.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "category": "hamburgueres"
   },
   {
     "id": 18,
-    "title": "Combo Família X-Salada",
-    "description": "6 X-Salada, batata frita grande e refrigerante 2L.",
-    "price": 109,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/96242/bbq-ribs-and-pulled-pork-dinner-for-6.ba9ea2ed663fc67effa9fd7a85624625.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
-    "category": "combos"
+    "title": "Hambúrguer de Wagyu (6 un)",
+    "description": "Caixa com 6 hambúrgueres de carne wagyu.",
+    "price": 89,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/106998/wagyu-burger-patties-6-pack.7837b88faa095c92a0a1a00414296beb.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "category": "carnes"
   },
   {
     "id": 19,
-    "title": "X-Calabresa Duplo",
-    "description": "2 hambúrgueres, calabresa grelhada, queijo e cebola caramelizada.",
-    "price": 69.99,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/79576/hog-heaven-pulled-pork-sausage-links.5012c36f6f049c131b04345c5326e4d3.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
-    "category": "hamburgueres"
+    "title": "Kit Festa Wagyu Americano",
+    "description": "Hambúrgueres de wagyu, pães e molhos para um grupo grande.",
+    "price": 199,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/109633/american-wagyu-burger-party-pack.6bb259a1c95c067d5da9a1057a9517e7.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "category": "combos"
   },
   {
     "id": 20,
-    "title": "Porção Gigante Batata com Cheddar e Bacon",
-    "description": "Batata frita crocante com cheddar cremoso e bacon, serve até 10 pessoas.",
-    "price": 109,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/90450/bbq-rib-tips-serves-10-15.c3f35f44d3b1650273c3cdd42494fb66.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
-    "category": "porcoes"
+    "title": "Kit 8 Cheeseburgers Completos",
+    "description": "8 cheeseburgers com pão, queijo e molho especial.",
+    "price": 89,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/134005/best-damn-cheeseburger-kit-8-pack.0c2ca295cc1b754d2867651184a07140.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "category": "combos"
   },
   {
     "id": 21,
-    "title": "Burger de Costela Premium 300g",
-    "description": "Hambúrguer de costela bovina 300g, queijo cheddar e molho barbecue.",
-    "price": 179,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/131304/texas-sized-smoked-beef-ribs.2b95cb8fcdb4eb21b28ae948f84e6b51.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
-    "category": "hamburgueres"
+    "title": "Kit 8 Burgers Teriyaki com Cebola Crispy",
+    "description": "8 burgers com molho teriyaki, cebola crispy e pão brioche.",
+    "price": 139,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/137097/Hall-by-Odo-Foie-Gras-Burger-1.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "category": "combos"
   },
   {
     "id": 22,
-    "title": "Combo 6 Burgers Artesanais",
-    "description": "6 hambúrgueres artesanais 150g com queijo e maionese da casa.",
-    "price": 109,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/115147/just-the-meat-bbq-faves.420232635cdaf0d4df3f4a78e6f3ca56.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "title": "Kit Burger Picante para 4",
+    "description": "4 burgers com queijo pepper jack, jalapeño e molho picante.",
+    "price": 79,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/120623/juicy-lucifer-burger-kit-for-4.5a231c2ed989431218aa6062ff89b20a.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
     "category": "combos"
   },
   {
     "id": 23,
-    "title": "Combo Porção Rústica + 2 Caipirinhas",
-    "description": "Batata rústica com cheddar e bacon e 2 caipirinhas de limão.",
-    "price": 95,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/134759/guys-bbq-trash-can-nachos-caliente-margaritas.8e15c70f4f0aef2bc3643274bd29459a.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "title": "Kit Burger Duplo Especial para 4",
+    "description": "4 burgers duplos com molho especial, alface e queijo.",
+    "price": 109,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/106701/le-pig-mac-kit-for-4.d9b274673ffc1a1a2035c9573291cae2.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
     "category": "combos"
   },
   {
     "id": 24,
-    "title": "Kit 4 Porções",
-    "description": "Batata frita, onion rings, nuggets e polenta frita.",
-    "price": 79,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/133014/bbq-sides-4-pack.64fe417f2fda9ad40fb4034cf416a91e.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
-    "category": "porcoes"
-  },
-  {
-    "id": 25,
-    "title": "Combo Frango Crocante 6",
-    "description": "6 sanduíches de frango crocante com molho especial e batata.",
-    "price": 129,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/133206/ribs-and-chicken-combo-pack-serves-6-8.cef1f90b5c3193c06e1c4b4cc9cff611.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "title": "Combo 4 Burgers Recheados à Escolha",
+    "description": "Escolha 4 sabores de burger recheado com queijo.",
+    "price": 99,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/132910/juicy-lucy-burgers-sweet-potato-puffs-choose-your-own-4-pack.c2994c945ac66b003c7763c4b3fd5255.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
     "category": "combos"
   },
   {
-    "id": 26,
-    "title": "Burger Artesanal 250g",
-    "description": "Hambúrguer 250g, queijo prato, tomate, alface e pão brioche.",
-    "price": 109,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/96692/half-texas-angus-smoked-brisket.c2b96b9fbe7f8bf7a3436777b3b79bc8.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "id": 25,
+    "title": "Cheeseburger Folhado (2 un)",
+    "description": "Cheeseburger envolto em massa folhada, assado e crocante.",
+    "price": 59,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/132490/the-burger-wellington-2-pack.eb53bc9ad74634bb0c5da44bc55f9362.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
     "category": "hamburgueres"
   },
   {
+    "id": 26,
+    "title": "Hambúrguer Maturado (Dry-Aged)",
+    "description": "Hambúrguer de carne maturada, sabor intenso.",
+    "price": 54,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/103715/dry-aged-blend-burgers.90e05b1839eff99eb724e7d6265e84f9.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "category": "carnes"
+  },
+  {
     "id": 27,
-    "title": "Combo Banquete de Burgers",
-    "description": "Hambúrgueres variados e porções de acompanhamento para 15 pessoas.",
-    "price": 159,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/96632/bbq-meat-and-sides-feast.e330bee9ac3a6e322500b411094b3ca4.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "title": "Kit Duplo Smash para 2",
+    "description": "2 burgers duplos estilo smash com queijo e molho especial.",
+    "price": 49,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/132733/handf-double-stack-burger-kit-for-2.4ecf6b1bee6b0ecef3b82606860a1b5b.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
     "category": "combos"
   },
   {
     "id": 28,
-    "title": "Combo Escolha 2 Burgers",
-    "description": "Escolha 2 hambúrgueres do cardápio e leve batata frita.",
-    "price": 64.95,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/131356/choose-your-own-world-championship-bbq-2-pack.aed7c509b847060a8fc8a5bc255e07c1.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
-    "category": "combos"
+    "title": "Hambúrguer Premium 170g (4 un)",
+    "description": "4 hambúrgueres premium de 170g cada.",
+    "price": 69,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/130074/the-gold-label-burger-4-patties-6oz-each-15-lbs.492945fff05ba5f036eca31df024d22f.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "category": "carnes"
   },
   {
     "id": 29,
-    "title": "Combo Clássico Brasileiro 4 X-Tudo",
-    "description": "4 X-Tudo com ovo, presunto, bacon, milho e batata palha.",
-    "price": 109,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/75438/food-explorer-carolina-bbq-pack.fdbd5d5d3f4f92d6c27ad8ef0243f0b3.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "title": "Kit 4 Cheeseburgers com Molho Barbecue",
+    "description": "4 cheeseburgers com queijo, cebola e molho barbecue.",
+    "price": 59,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/131302/legendary-cheesy-western-burger-kit-4-pack.393ceddb3bca3acd862e762e48e4c207.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
     "category": "combos"
   },
   {
     "id": 30,
-    "title": "Burger de Filé Mignon com Pimenta",
-    "description": "Hambúrguer de filé mignon 180g, queijo gorgonzola e geleia de pimenta.",
-    "price": 165,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/99462/mesquite-smoked-peppered-beef-tenderloin.5c314418a1f75c7057eed686e2fad46f.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
-    "category": "hamburgueres"
-  },
-  {
-    "id": 31,
-    "title": "Jalapeño Empanado",
-    "description": "Pimenta jalapeño empanada recheada com cheddar e bacon.",
-    "price": 79,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/131365/bacon-wrapped-cheddar-jalapeno-sausage-slammers.1aad356ed0b86ebefde0c645520fddb3.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
-    "category": "porcoes"
-  },
-  {
-    "id": 32,
-    "title": "Combo Família X-Egg",
-    "description": "8 X-Egg com ovo frito, queijo e bacon, mais batata grande.",
-    "price": 139,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/96250/bbq-ribs-and-pulled-pork-dinner-for-8.283f3612fdcc300876b961dc513056ea.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "title": "Kit 8 Burgers Teriyaki e Wagyu",
+    "description": "8 burgers com carne wagyu, molho teriyaki e cebola crispy.",
+    "price": 119,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/137099/Hall-by-Odo-Burger-Combo.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
     "category": "combos"
   },
   {
+    "id": 31,
+    "title": "Kit Burger Steakhouse para 4",
+    "description": "4 burgers de carne selecionada, estilo casa de carnes.",
+    "price": 99,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/105255/keens-burger-kit-for-4.862e70d1671202747d23f732f3453c81.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "category": "combos"
+  },
+  {
+    "id": 32,
+    "title": "Carne Moída de Wagyu 100%",
+    "description": "Carne moída 100% wagyu para hambúrgueres e receitas.",
+    "price": 69,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/134623/100-fullblood-wagyu-beef-ground-beef.3ce763ed33cc05cddecc1978cb197a7e.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "category": "carnes"
+  },
+  {
     "id": 33,
-    "title": "Burger de Pernil Defumado",
-    "description": "Pernil desfiado defumado, queijo muçarela e molho barbecue.",
-    "price": 109,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/97720/pit-smoked-bbq-ham.0f460774046cd1293c0ce10596021399.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "title": "Cheeseburger Folhado (4 un)",
+    "description": "4 cheeseburgers envoltos em massa folhada, assados e crocantes.",
+    "price": 89,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/131557/the-burger-wellington-4-pack.aca42e69c68050d853d94eb5d4076dac.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
     "category": "hamburgueres"
   },
   {
     "id": 34,
-    "title": "Combo Burger de Costela + Porção",
-    "description": "2 burgers de costela e porção de batata para 4 pessoas.",
-    "price": 99,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/101081/ribs-and-pulled-pork-combo-for-4.fda85caa87209b57671b893e01f5deea.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
-    "category": "combos"
+    "title": "Hambúrguer de Peito Bovino Defumado + Tempero",
+    "description": "Hambúrgueres de peito bovino defumado com tempero seco.",
+    "price": 89,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/131538/mesquite-smoked-brisket-burger-patties-dry-rub.628f7434c98a870a57b36c0c1dc4ec3f.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "category": "carnes"
   },
   {
     "id": 35,
-    "title": "Batata Rústica com Carne Desfiada",
-    "description": "Batata rústica com carne desfiada, cheddar e cebolinha.",
-    "price": 79,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/115312/guys-bbq-pulled-pork-trash-can-nachos.5783c0f7459bfc0adbbcf063edced3fb.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
-    "category": "porcoes"
+    "title": "Kit Burger Vegetal para 8",
+    "description": "8 burgers vegetais, com pão, queijo e molhos.",
+    "price": 169,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/129127/gott-s-impossible-burger-kit-for-8.83516ceaacc8918f0ccad6575a6b8425.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "category": "vegetarianos"
   },
   {
     "id": 36,
-    "title": "Kit Monte seu Burger",
-    "description": "Kit com 8 pães, hambúrgueres, queijo e molhos para montar em casa.",
-    "price": 99.99,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/135494/Joe_s-KC-Z-Man-Product-6.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "title": "Kit Degustação de Carnes e Burgers",
+    "description": "Seleção de bifes e hambúrgueres para degustar.",
+    "price": 135,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/133612/goldbelly-steak-burger-sampler.30f9703bf7c2355cffa8846e328481d0.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
     "category": "combos"
   },
   {
     "id": 37,
-    "title": "Coxinha de Carne Desfiada (20 un)",
-    "description": "Coxinhas crocantes recheadas com carne desfiada temperada.",
-    "price": 79,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/69634/pulled-pork-bbq-pie.fdc5123609d3dcf39d9f9342a9433732.png?ixlib=react-9.0.2&auto=format&ar=1%3A1",
-    "category": "porcoes"
+    "title": "Kit 8 Burgers de Wagyu da Casa",
+    "description": "8 burgers de wagyu com molho especial da casa.",
+    "price": 99,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/137095/Hall-by-Odo-Signature-Burger-1.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "category": "combos"
   },
   {
     "id": 38,
-    "title": "Kit Molhos da Casa",
-    "description": "3 molhos: maionese verde, barbecue e cheddar cremoso.",
-    "price": 49,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/135170/image004.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
-    "category": "molhos"
+    "title": "Caixa de 12 Hambúrgueres Gourmet",
+    "description": "12 hambúrgueres gourmet congelados, prontos para a grelha.",
+    "price": 89,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/97480/gourmet-burger-box-12-pack.a35a99e7afd03e8d1f5d3bf2eb33c46a.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "category": "carnes"
   },
   {
     "id": 39,
-    "title": "Combo Mega Burgers",
-    "description": "Hambúrgueres variados, porções e bebidas para uma mesa farta.",
-    "price": 239,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/78975/kc-bbq-sampler.440771bc7783f25ff6bccc8cb8d779ca.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "title": "Kit 4 Burgers Teriyaki com Cebola Crispy",
+    "description": "4 burgers com molho teriyaki, cebola crispy e pão brioche.",
+    "price": 89,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/137098/Hall-by-Odo-Foie-Gras-Burger-1.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
     "category": "combos"
   },
   {
     "id": 40,
-    "title": "Combo Piquenique 6 Pessoas",
-    "description": "6 hambúrgueres, batata frita, onion rings e refrigerantes.",
-    "price": 239,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/134212/backyard-bbq-picnic-for-6.2be8d9286f622c9cfe873c6b728b3175.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "title": "Kit 4 Burgers de Wagyu da Casa",
+    "description": "4 burgers de wagyu com molho especial da casa.",
+    "price": 69,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/137096/Hall-by-Odo-Signature-Burger-1.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
     "category": "combos"
   },
   {
     "id": 41,
-    "title": "Combo Mais Vendidos",
-    "description": "Os burgers mais pedidos da casa com porção de batata.",
-    "price": 189,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/66741/kings-pig-out-party-pack.06e697890e8ff7674df25ec980412cac.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
-    "category": "combos"
+    "title": "Hambúrgueres Sortidos (12 un)",
+    "description": "12 hambúrgueres de sabores variados para a grelha.",
+    "price": 39,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/108388/burger-patty-assortment-12-pack.1a508c39aa7b49a00c1c4349f88670a4.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "category": "carnes"
   },
   {
     "id": 42,
-    "title": "Combo Festa 16 Pessoas",
-    "description": "16 hambúrgueres variados com batata e molhos para a festa.",
-    "price": 199,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/134189/smoked-whole-bbq-brisket-unsliced-serves-16.9858b33f5b689898903a184261a9d731.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
-    "category": "combos"
+    "title": "Kit Burger Vegetal para 4",
+    "description": "4 burgers vegetais, com pão, queijo e molhos.",
+    "price": 109,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/135117/IB_Burgers_2.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "category": "vegetarianos"
   },
   {
     "id": 43,
-    "title": "Combo Burgers Regionais",
-    "description": "4 burgers com ingredientes brasileiros: carne seca, coalho e farofa.",
-    "price": 119,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/126766/unconventional-texas-bbq-sampler-for-4-6.ee40a926a0863ceeb13b1eafb987c7d1.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
-    "category": "combos"
+    "title": "Hambúrguer Blend de Costela",
+    "description": "Hambúrguer feito com blend de costela bovina.",
+    "price": 52,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/103717/short-rib-blend-burgers.a078c983a9ba2b3628a944a0c885ae14.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "category": "carnes"
   },
   {
     "id": 44,
-    "title": "X-Costela BBQ Duplo",
-    "description": "Hambúrguer duplo de costela, cheddar, bacon e barbecue.",
-    "price": 139,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/91839/texas-sized-bbq-ribs-2-racks.317434b983d87ea730139222ae983774.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "title": "Burger de Camarão",
+    "description": "Hambúrguer de camarão empanado, com molho tártaro.",
+    "price": 79,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/112675/classic-shrimp-burgers.965772a8abe95e6e5579e86312d74de6.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
     "category": "hamburgueres"
   },
   {
     "id": 45,
-    "title": "Combo Buffet 16 Pessoas",
-    "description": "Buffet de hambúrgueres, porções e molhos para 16 pessoas.",
-    "price": 239,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/134229/best-sellers-bbq-buffet-pack.995326b83b438923e7109f6cabe4f01a.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "title": "Combo Fast Food 6 Refeições",
+    "description": "6 combos de burger, batata frita e refrigerante.",
+    "price": 79,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/134095/moobys-meal-kit-6-pack.d0e1a6e3dd32eb2673b5df60c3db1818.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
     "category": "combos"
   },
   {
     "id": 46,
-    "title": "Combo Festa Burgers Variados",
-    "description": "16 hambúrgueres de sabores variados e batata grande.",
-    "price": 239,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/132527/barbeque-feast-for-8-12.33d57b4d33aee93b40c12c876061b0a6.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "title": "Combo 8 Burgers Recheados à Escolha",
+    "description": "Escolha 8 sabores de burger recheado com queijo.",
+    "price": 149,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/132978/juicy-lucy-burgers-sweet-potato-puffs-choose-your-own-8-pack.54ad2dc40fb4708ec1b6e5c3ccdf2f89.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
     "category": "combos"
   },
   {
     "id": 47,
-    "title": "Burger de Carne Seca",
-    "description": "Hambúrguer de carne seca, queijo coalho e geleia de pimenta.",
-    "price": 139,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/101803/half-pit-smoked-pastrami-brisket-3-lbs.46a73b67344b4c19a012476ef4937ffd.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
-    "category": "hamburgueres"
+    "title": "Kit Burger Defumado com Linguiças Apimentadas",
+    "description": "Hambúrgueres defumados, linguiças apimentadas e tempero seco.",
+    "price": 109,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/79492/mesquite-smoked-brisket-burger-patties-hot-links-dry-rub.41cbe9a5d29f1a4ef3491ab6eb8713a5.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "category": "combos"
   },
   {
     "id": 48,
-    "title": "X-Costela Desfiada",
-    "description": "Costela desfiada no pão brioche com queijo e molho barbecue.",
-    "price": 89,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/67771/bbq-pork-ribs-4-racks.7605c73ff368c5e344eb8637a363e991.png?ixlib=react-9.0.2&auto=format&ar=1%3A1",
-    "category": "hamburgueres"
+    "title": "Kit 6 Cheeseburgers com Pimenta Verde",
+    "description": "6 cheeseburgers com queijo e pimenta verde assada.",
+    "price": 109,
+    "thumbnail": "https://goldbelly.imgix.net/uploads/product_image/image/25753/green-chile-cheeseburger-6-pack.f3b980b43c8661e8fac3634b082668a5.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
+    "category": "combos"
   }
 ]
