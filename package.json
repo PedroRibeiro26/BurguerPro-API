@@ -1,0 +1,24 @@
+{
+  "name": "burguerpro-api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/PedroRibeiro26/BurguerPro-API.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/PedroRibeiro26/BurguerPro-API/issues"
+  },
+  "homepage": "https://github.com/PedroRibeiro26/BurguerPro-API#readme",
+  "dependencies": {
+    "json-server": "^1.0.0-beta.15"
+  }
+}
