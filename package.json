@@ -19,6 +19,7 @@
   },
   "homepage": "https://github.com/PedroRibeiro26/BurguerPro-API#readme",
   "dependencies": {
+    "cors": "^2.8.6",
     "express": "^5.3.0",
     "json-server": "^1.0.0-beta.15"
   }
