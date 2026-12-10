@@ -25,14 +25,6 @@
   },
   {
     "id": 4,
-    "title": "Kit Burger Especial da Casa para 6",
-    "description": "6 burgers com molho especial, queijo e cebola caramelizada.",
-    "price": 99,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/131436/le-big-matt-kit-for-6.1ddae6e382bb3218eeb0fd5247de115a.jpg?ixlib=react-9.0.2&auto=format&ar=1%3A1",
-    "category": "combos"
-  },
-  {
-    "id": 5,
     "title": "Combo 16 Cheeseburgers Clássicos",
     "description": "16 cheeseburgers prontos para festas e confraternizações.",
     "price": 89,
@@ -40,7 +32,7 @@
     "category": "combos"
   },
   {
-    "id": 6,
+    "id": 5,
     "title": "Hambúrguer de Wagyu (12 un)",
     "description": "Caixa com 12 hambúrgueres de carne wagyu, macios e suculentos.",
     "price": 129,
@@ -48,15 +40,7 @@
     "category": "carnes"
   },
   {
-    "id": 7,
-    "title": "Hambúrguer Prime 220g (18 un)",
-    "description": "18 hambúrgueres de carne bovina prime, 220g cada.",
-    "price": 175.95,
-    "thumbnail": "https://goldbelly.imgix.net/uploads/showcase_media_asset/image/133009/usda-prime-burgers-pack-of-18-8oz-each.274c67f15aa1c0b210dbf51801706670.png?ixlib=react-9.0.2&auto=format&ar=1%3A1",
-    "category": "carnes"
-  },
-  {
-    "id": 8,
+    "id": 6,
     "title": "Kit Burger Recheado para 6",
     "description": "6 burgers recheados com queijo, bacon e molho da casa.",
     "price": 129,
@@ -64,7 +48,7 @@
     "category": "combos"
   },
   {
-    "id": 9,
+    "id": 7,
     "title": "Kit Duplo Smash para 4",
     "description": "4 burgers duplos estilo smash com queijo e molho especial.",
     "price": 79,
@@ -72,7 +56,7 @@
     "category": "combos"
   },
   {
-    "id": 10,
+    "id": 8,
     "title": "Kit Festa de Hambúrgueres",
     "description": "Seleção de hambúrgueres, pães e molhos para a festa.",
     "price": 109,
@@ -80,7 +64,7 @@
     "category": "combos"
   },
   {
-    "id": 11,
+    "id": 9,
     "title": "Kit 4 Burgers ao Molho de Pimenta-do-Reino",
     "description": "4 hambúrgueres com queijo e molho cremoso de pimenta-do-reino.",
     "price": 99,
@@ -88,7 +72,7 @@
     "category": "combos"
   },
   {
-    "id": 12,
+    "id": 10,
     "title": "Blend Bovino para Hambúrguer 1,8kg",
     "description": "Blend de carnes bovinas para moldar hambúrgueres em casa.",
     "price": 79,
@@ -96,7 +80,7 @@
     "category": "carnes"
   },
   {
-    "id": 13,
+    "id": 11,
     "title": "Kit Cheeseburger Completo para 8",
     "description": "Pães, hambúrgueres, queijo e molhos para montar 8 cheeseburgers.",
     "price": 149,
@@ -104,7 +88,7 @@
     "category": "combos"
   },
   {
-    "id": 14,
+    "id": 12,
     "title": "Combo Burger + Linguiça Defumada",
     "description": "Hambúrgueres artesanais acompanhados de linguiça defumada.",
     "price": 149,
@@ -112,7 +96,7 @@
     "category": "combos"
   },
   {
-    "id": 15,
+    "id": 13,
     "title": "Combo 4 Burgers Recheados + Bolinhos de Batata-Doce",
     "description": "4 burgers recheados de queijo com bolinhos de batata-doce.",
     "price": 99,
@@ -120,7 +104,7 @@
     "category": "combos"
   },
   {
-    "id": 16,
+    "id": 14,
     "title": "Kit 5 Burgers Recheados de Queijo",
     "description": "5 burgers com queijo derretido no recheio, pães inclusos.",
     "price": 79,
@@ -128,7 +112,7 @@
     "category": "combos"
   },
   {
-    "id": 17,
+    "id": 15,
     "title": "Hambúrguer de Cheddar Maturado com Jalapeño (6 un)",
     "description": "6 hambúrgueres com cheddar maturado e pimenta jalapeño.",
     "price": 139,
@@ -136,7 +120,7 @@
     "category": "hamburgueres"
   },
   {
-    "id": 18,
+    "id": 16,
     "title": "Hambúrguer de Wagyu (6 un)",
     "description": "Caixa com 6 hambúrgueres de carne wagyu.",
     "price": 89,
@@ -144,7 +128,7 @@
     "category": "carnes"
   },
   {
-    "id": 19,
+    "id": 17,
     "title": "Kit Festa Wagyu Americano",
     "description": "Hambúrgueres de wagyu, pães e molhos para um grupo grande.",
     "price": 199,
@@ -152,7 +136,7 @@
     "category": "combos"
   },
   {
-    "id": 20,
+    "id": 18,
     "title": "Kit 8 Cheeseburgers Completos",
     "description": "8 cheeseburgers com pão, queijo e molho especial.",
     "price": 89,
@@ -160,7 +144,7 @@
     "category": "combos"
   },
   {
-    "id": 21,
+    "id": 19,
     "title": "Kit 8 Burgers Teriyaki com Cebola Crispy",
     "description": "8 burgers com molho teriyaki, cebola crispy e pão brioche.",
     "price": 139,
@@ -168,7 +152,7 @@
     "category": "combos"
   },
   {
-    "id": 22,
+    "id": 20,
     "title": "Kit Burger Picante para 4",
     "description": "4 burgers com queijo pepper jack, jalapeño e molho picante.",
     "price": 79,
@@ -176,7 +160,7 @@
     "category": "combos"
   },
   {
-    "id": 23,
+    "id": 21,
     "title": "Kit Burger Duplo Especial para 4",
     "description": "4 burgers duplos com molho especial, alface e queijo.",
     "price": 109,
@@ -184,7 +168,7 @@
     "category": "combos"
   },
   {
-    "id": 24,
+    "id": 22,
     "title": "Combo 4 Burgers Recheados à Escolha",
     "description": "Escolha 4 sabores de burger recheado com queijo.",
     "price": 99,
@@ -192,7 +176,7 @@
     "category": "combos"
   },
   {
-    "id": 25,
+    "id": 23,
     "title": "Cheeseburger Folhado (2 un)",
     "description": "Cheeseburger envolto em massa folhada, assado e crocante.",
     "price": 59,
@@ -200,7 +184,7 @@
     "category": "hamburgueres"
   },
   {
-    "id": 26,
+    "id": 24,
     "title": "Hambúrguer Maturado (Dry-Aged)",
     "description": "Hambúrguer de carne maturada, sabor intenso.",
     "price": 54,
@@ -208,7 +192,7 @@
     "category": "carnes"
   },
   {
-    "id": 27,
+    "id": 25,
     "title": "Kit Duplo Smash para 2",
     "description": "2 burgers duplos estilo smash com queijo e molho especial.",
     "price": 49,
@@ -216,7 +200,7 @@
     "category": "combos"
   },
   {
-    "id": 28,
+    "id": 26,
     "title": "Hambúrguer Premium 170g (4 un)",
     "description": "4 hambúrgueres premium de 170g cada.",
     "price": 69,
@@ -224,7 +208,7 @@
     "category": "carnes"
   },
   {
-    "id": 29,
+    "id": 27,
     "title": "Kit 4 Cheeseburgers com Molho Barbecue",
     "description": "4 cheeseburgers com queijo, cebola e molho barbecue.",
     "price": 59,
@@ -232,7 +216,7 @@
     "category": "combos"
   },
   {
-    "id": 30,
+    "id": 28,
     "title": "Kit 8 Burgers Teriyaki e Wagyu",
     "description": "8 burgers com carne wagyu, molho teriyaki e cebola crispy.",
     "price": 119,
@@ -240,7 +224,7 @@
     "category": "combos"
   },
   {
-    "id": 31,
+    "id": 29,
     "title": "Kit Burger Steakhouse para 4",
     "description": "4 burgers de carne selecionada, estilo casa de carnes.",
     "price": 99,
@@ -248,7 +232,7 @@
     "category": "combos"
   },
   {
-    "id": 32,
+    "id": 30,
     "title": "Carne Moída de Wagyu 100%",
     "description": "Carne moída 100% wagyu para hambúrgueres e receitas.",
     "price": 69,
@@ -256,7 +240,7 @@
     "category": "carnes"
   },
   {
-    "id": 33,
+    "id": 31,
     "title": "Cheeseburger Folhado (4 un)",
     "description": "4 cheeseburgers envoltos em massa folhada, assados e crocantes.",
     "price": 89,
@@ -264,7 +248,7 @@
     "category": "hamburgueres"
   },
   {
-    "id": 34,
+    "id": 32,
     "title": "Hambúrguer de Peito Bovino Defumado + Tempero",
     "description": "Hambúrgueres de peito bovino defumado com tempero seco.",
     "price": 89,
@@ -272,7 +256,7 @@
     "category": "carnes"
   },
   {
-    "id": 35,
+    "id": 33,
     "title": "Kit Burger Vegetal para 8",
     "description": "8 burgers vegetais, com pão, queijo e molhos.",
     "price": 169,
@@ -280,7 +264,7 @@
     "category": "vegetarianos"
   },
   {
-    "id": 36,
+    "id": 34,
     "title": "Kit Degustação de Carnes e Burgers",
     "description": "Seleção de bifes e hambúrgueres para degustar.",
     "price": 135,
@@ -288,7 +272,7 @@
     "category": "combos"
   },
   {
-    "id": 37,
+    "id": 35,
     "title": "Kit 8 Burgers de Wagyu da Casa",
     "description": "8 burgers de wagyu com molho especial da casa.",
     "price": 99,
@@ -296,7 +280,7 @@
     "category": "combos"
   },
   {
-    "id": 38,
+    "id": 36,
     "title": "Caixa de 12 Hambúrgueres Gourmet",
     "description": "12 hambúrgueres gourmet congelados, prontos para a grelha.",
     "price": 89,
@@ -304,7 +288,7 @@
     "category": "carnes"
   },
   {
-    "id": 39,
+    "id": 37,
     "title": "Kit 4 Burgers Teriyaki com Cebola Crispy",
     "description": "4 burgers com molho teriyaki, cebola crispy e pão brioche.",
     "price": 89,
@@ -312,7 +296,7 @@
     "category": "combos"
   },
   {
-    "id": 40,
+    "id": 38,
     "title": "Kit 4 Burgers de Wagyu da Casa",
     "description": "4 burgers de wagyu com molho especial da casa.",
     "price": 69,
@@ -320,7 +304,7 @@
     "category": "combos"
   },
   {
-    "id": 41,
+    "id": 39,
     "title": "Hambúrgueres Sortidos (12 un)",
     "description": "12 hambúrgueres de sabores variados para a grelha.",
     "price": 39,
@@ -328,7 +312,7 @@
     "category": "carnes"
   },
   {
-    "id": 42,
+    "id": 40,
     "title": "Kit Burger Vegetal para 4",
     "description": "4 burgers vegetais, com pão, queijo e molhos.",
     "price": 109,
@@ -336,7 +320,7 @@
     "category": "vegetarianos"
   },
   {
-    "id": 43,
+    "id": 41,
     "title": "Hambúrguer Blend de Costela",
     "description": "Hambúrguer feito com blend de costela bovina.",
     "price": 52,
@@ -344,7 +328,7 @@
     "category": "carnes"
   },
   {
-    "id": 44,
+    "id": 42,
     "title": "Burger de Camarão",
     "description": "Hambúrguer de camarão empanado, com molho tártaro.",
     "price": 79,
@@ -352,7 +336,7 @@
     "category": "hamburgueres"
   },
   {
-    "id": 45,
+    "id": 43,
     "title": "Combo Fast Food 6 Refeições",
     "description": "6 combos de burger, batata frita e refrigerante.",
     "price": 79,
@@ -360,7 +344,7 @@
     "category": "combos"
   },
   {
-    "id": 46,
+    "id": 44,
     "title": "Combo 8 Burgers Recheados à Escolha",
     "description": "Escolha 8 sabores de burger recheado com queijo.",
     "price": 149,
@@ -368,7 +352,7 @@
     "category": "combos"
   },
   {
-    "id": 47,
+    "id": 45,
     "title": "Kit Burger Defumado com Linguiças Apimentadas",
     "description": "Hambúrgueres defumados, linguiças apimentadas e tempero seco.",
     "price": 109,
@@ -376,7 +360,7 @@
     "category": "combos"
   },
   {
-    "id": 48,
+    "id": 46,
     "title": "Kit 6 Cheeseburgers com Pimenta Verde",
     "description": "6 cheeseburgers com queijo e pimenta verde assada.",
     "price": 109,
